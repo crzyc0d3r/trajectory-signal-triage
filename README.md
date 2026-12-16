@@ -1,8 +1,8 @@
-# trajectory-signal-triage
+# Prioritizing agent trajectories for review
 
-You have thousands of agent trajectories from production and an
-annotation budget of 100. Which 100 do you review to actually improve
-the agent — **without** spending LLM tokens to score them?
+Given a budget of 100 human reviews, which 100 agent trajectories should
+you select from thousands of runs? This project ranks candidates using
+signals from the traces without spending tokens on a model judge.
 
 This repo implements and compares three answers on a synthetic but
 realistically-shaped trajectory corpus:
@@ -41,16 +41,7 @@ measurably imperfect — as they are in real life.
 
 ## Pipeline
 
-```mermaid
-flowchart LR
-    G[Production log<br/>2000 trajectories] --> S[signals.py<br/>rule-based scoring]
-    G --> R[random sample]
-    G --> L[length heuristic]
-    S --> T[top-100 by signal score]
-    R --> M[compare informativeness<br/>against ground truth]
-    L --> M
-    T --> M
-```
+![Prioritizing agent trajectories for review workflow from Production log to compare informativeness](docs/architecture.svg)
 
 ## Run it
 
