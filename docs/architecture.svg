@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="714" height="484" viewBox="0 0 714 484" role="img" aria-labelledby="title description">
+  <title id="title">Prioritizing agent trajectories for review workflow from Production log to compare informativeness</title>
+  <desc id="description">Production log 2000 trajectories → signals.py rule-based scoring. Production log 2000 trajectories → random sample. Production log 2000 trajectories → length heuristic. signals.py rule-based scoring → top-100 by signal score. random sample → compare informativeness against ground truth. length heuristic → compare informativeness against ground truth. top-100 by signal score → compare informativeness against ground truth.</desc>
+  <style>
+    svg{--bg:#f8fafc;--outline:#c8d7e6;--surface:#fff;--ink:#102947;--soft:#38516c;--border:#a4b9cf;--inverted:#fff;--slate:#526e8a;--cluster:#eef3f9;--tile:#fff}
+    .blue{color:#255cbd}.green{color:#007569}.violet{color:#6747b3}.amber{color:#aa4d11}.red{color:#af3947}.ink{color:var(--ink)}.gray{color:var(--slate)}
+    .page{fill:var(--bg);stroke:var(--outline);stroke-width:1.8}.panel{fill:var(--cluster);stroke:var(--border);stroke-width:1.5;stroke-dasharray:6 5}
+    .node{fill:var(--surface);stroke:currentColor;stroke-opacity:.62;stroke-width:1.8}
+    text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-size:18px;font-weight:600;fill:var(--ink)}
+    .sub{font-size:17px;font-weight:400;fill:var(--soft)}.head{font-size:17px;fill:var(--soft)}.badge{font-size:16px;fill:currentColor}
+    .edge,.glyph{stroke:currentColor;stroke-width:2.65;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .dash{stroke-dasharray:7 6}.edge-bg{stroke:var(--bg);stroke-width:6;fill:none}.arrow{fill:currentColor;stroke:currentColor;stroke-width:1;stroke-linejoin:round}
+    .well{fill:currentColor;fill-opacity:.10}.pill{fill:var(--tile);stroke:currentColor;stroke-opacity:.36;stroke-width:1.2}
+    .ink .node{fill:var(--ink);stroke:var(--ink)}.ink text{fill:var(--inverted)}.ink use{color:var(--inverted)}.ink .well{fill:var(--inverted);fill-opacity:.15}
+    @media(prefers-color-scheme:dark){
+      svg{--bg:#0e1928;--outline:#344862;--surface:#1a2b41;--ink:#e2efff;--soft:#c4d4e9;--border:#526b88;--inverted:#10213a;--slate:#a3bad2;--cluster:#132235;--tile:#14243a}
+      .blue{color:#94baff}.green{color:#64dfc6}.violet{color:#c4adff}.amber{color:#ffbc7f}.red{color:#ff9eac}
+    }
+  </style>
+  <defs>
+    <g id="i-code" class="glyph"><path d="M14 12 3 24l11 12m20-24 11 12-11 12M29 6 19 42"/></g>
+    <g id="i-doc" class="glyph"><path d="M10 4h19l9 9v31H10zM28 4v11h10M16 22h15M16 29h15M16 36h9"/></g>
+    <g id="i-rank" class="glyph"><path d="M6 9h36M6 24h26M6 39h15" stroke-width="6"/></g>
+    <g id="i-scale" class="glyph"><path d="M24 5v36m-10 1h20M6 12h36M10 12 2 29q8 10 16 0Zm28 0-8 17q8 10 16 0ZM2 29h16m12 0h16"/></g>
+    <g id="i-stack" class="glyph"><path d="M3 14 24 4l21 10-21 10ZM3 24l21 10 21-10M3 34l21 10 21-10"/></g>
+  </defs>
+  <rect x="1" y="1" width="712" height="482" rx="22" class="page"/>
+  <g transform="translate(26 26)">
+    <g class="gray"><path d="M341.77,76.5 C320.27,88.39 296.3,101.66 274.05,113.98" class="edge-bg"/><path d="M341.77,76.5 C320.27,88.39 296.3,101.66 274.05,113.98" class="edge"/><polygon class="arrow" points="276.09,116.97 265.33,118.8 272.6,110.66"/></g>
+    <g class="gray"><path d="M409.5,76.4 C409.5,117.27 409.5,182.85 409.5,227.38" class="edge-bg"/><path d="M409.5,76.4 C409.5,117.27 409.5,182.85 409.5,227.38" class="edge"/><polygon class="arrow" points="413.1,227.37 409.5,237.67 405.89,227.37"/></g>
+    <g class="gray"><path d="M455.61,76.33 C471.21,88.96 488.72,103.14 504.73,116.1" class="edge-bg"/><path d="M455.61,76.33 C471.21,88.96 488.72,103.14 504.73,116.1" class="edge"/><polygon class="arrow" points="506.73,113.08 512.47,122.37 502.2,118.69"/></g>
+    <g class="gray"><path d="M176.32,197.35 C171.37,207.51 165.95,218.64 160.8,229.21" class="edge-bg"/><path d="M176.32,197.35 C171.37,207.51 165.95,218.64 160.8,229.21" class="edge"/><polygon class="arrow" points="164.17,230.52 156.42,238.2 157.69,227.36"/></g>
+    <g class="gray"><path d="M409.5,310.27 C409.5,319.74 409.5,330.28 409.5,340.56" class="edge-bg"/><path d="M409.5,310.27 C409.5,319.74 409.5,330.28 409.5,340.56" class="edge"/><polygon class="arrow" points="413.1,340.55 409.5,350.85 405.89,340.55"/></g>
+    <g class="gray"><path d="M557.36,193.38 C556.65,225.68 551.37,274.79 528.5,310.01 519.53,323.82 507.34,335.93 494.17,346.32" class="edge-bg"/><path d="M557.36,193.38 C556.65,225.68 551.37,274.79 528.5,310.01 519.53,323.82 507.34,335.93 494.17,346.32" class="edge"/><polygon class="arrow" points="496.51,349.07 486.09,352.3 492.23,343.27"/></g>
+    <g class="gray"><path d="M217.25,310.43 C245.83,322.55 278.52,336.43 308.74,349.25" class="edge-bg"/><path d="M217.25,310.43 C245.83,322.55 278.52,336.43 308.74,349.25" class="edge"/><polygon class="arrow" points="309.82,345.79 317.89,353.13 307,352.43"/></g>
+    <g class="ink"><rect class="node" x="298.5" y="0.01" width="222" height="76" rx="14"/><circle class="well" cx="329.5" cy="38.01" r="20"/><use xlink:href="#i-doc" transform="translate(316.3,24.81) scale(.55)"/><text x="430.5" y="32.51" class="main">Production log</text><text x="430.5" y="55.51" class="sub">2000 trajectories</text></g>
+    <g class="blue"><rect class="node" x="75.5" y="121.01" width="238" height="76" rx="14"/><circle class="well" cx="106.5" cy="159.01" r="20"/><use xlink:href="#i-code" transform="translate(93.3,145.81) scale(.55)"/><text x="215.5" y="153.51" class="main">signals.py</text><text x="215.5" y="176.51" class="sub">rule-based scoring</text></g>
+    <g class="green"><rect class="node" x="303.5" y="242.01" width="212" height="68" rx="14"/><circle class="well" cx="334.5" cy="276.01" r="20"/><use xlink:href="#i-rank" transform="translate(321.3,262.81) scale(.55)"/><text x="430.5" y="282.01" class="main">random sample</text></g>
+    <g class="blue"><rect class="node" x="451" y="125.01" width="211" height="68" rx="14"/><circle class="well" cx="482" cy="159.01" r="20"/><use xlink:href="#i-stack" transform="translate(468.8,145.81) scale(.55)"/><text x="577.5" y="165.01" class="main">length heuristic</text></g>
+    <g class="green"><rect class="node" x="0" y="242.01" width="277" height="68" rx="14"/><circle class="well" cx="31" cy="276.01" r="20"/><use xlink:href="#i-rank" transform="translate(17.8,262.81) scale(.55)"/><text x="159.5" y="282.01" class="main">top-100 by signal score</text></g>
+    <g class="ink"><rect class="node" x="261.5" y="355.01" width="296" height="76" rx="14"/><circle class="well" cx="292.5" cy="393.01" r="20"/><use xlink:href="#i-scale" transform="translate(279.3,379.81) scale(.55)"/><text x="430.5" y="387.51" class="main">compare informativeness</text><text x="430.5" y="410.51" class="sub">against ground truth</text></g>
+  </g>
+</svg>
